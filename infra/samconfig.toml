@@ -1,0 +1,12 @@
+
+version = 0.1
+
+[default.global.parameters]
+stack_name = "graphql-backend-dev"
+
+[default.deploy.parameters]
+region = "ap-south-1"
+capabilities = "CAPABILITY_IAM"
+resolve_s3 = true
+disable_rollback = false
+confirm_changeset = true
