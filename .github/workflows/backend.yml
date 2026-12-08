@@ -69,6 +69,9 @@ jobs:
       - name: Setup AWS SAM
         uses: aws-actions/setup-sam@v2
 
+      - name: Install esbuild
+        run: npm install --global esbuild@0.28.2
+
       - name: Build SAM application
         working-directory: infra
         run: sam build --template-file template.yaml
@@ -81,3 +84,4 @@ jobs:
             --no-confirm-changeset \
             --no-fail-on-empty-changeset \
             --capabilities CAPABILITY_IAM
+
